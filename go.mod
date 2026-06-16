@@ -1,4 +1,4 @@
-module github.com/djkazic/neutrino
+module github.com/ZeusLN/neutrino/v2
 
 require (
 	github.com/btcsuite/btcd v0.23.3
